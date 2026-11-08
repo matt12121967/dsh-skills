@@ -51,12 +51,13 @@ pwsh -File tools\elevate.ps1 -Script .\deploy.ps1               # 提权运行�
 
 ## 通用流程技能（34 条）
 
-除核心纪律外，仓库还收了 34 条通用流程技能，不需要的可以 `-Only` 挑着装：
+除核心纪律外，仓库还收了 35 条通用流程技能，不需要的可以 `-Only` 挑着装：
 
 ```
 ask-matt, code-review, codebase-design, coding-discipline, decision-preflight,
 diagnosing-bugs, domain-modeling, grill-me, grill-with-docs, grilling, handoff,
-implement, implement-spec, improve-codebase-architecture, planning-with-files,
+implement, implement-spec, improve-codebase-architecture, local-app-first,
+planning-with-files,
 pr, prototype, react-best-practices, research, retro, setup-matt-pocock-skills,
 superpowers-workflow, tdd, teach, to-questionnaire, to-spec, to-tickets, triage,
 wait-what, wayfinder, web-design-guidelines, wizard, writing-for-agents, writing-guidelines
