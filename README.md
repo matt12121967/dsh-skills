@@ -12,7 +12,7 @@ DSH 客户端的基础纪律技能包。装到任何一台机器上，模型就�
 $z="$env:TEMP\dsh-skills.zip"; irm https://codeload.github.com/matt12121967/dsh-skills/zip/refs/heads/main -OutFile $z; Expand-Archive $z "$env:TEMP\dsh-skills-src" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\dsh-skills-src\dsh-skills-main\install.ps1"
 ```
 
-装完新开一个 DSH 会话，技能目录里应出现 42 条（8 条核心纪律 + 34 条通用流程），另外 `$env:DSH_HOME\tools\` 会被放好 `lessons.ps1`、`check-script.ps1`、`elevate.ps1`。
+装完新开一个 DSH 会话，技能目录里应出现 43 条（8 条核心纪律 + 35 条通用流程），另外 `$env:DSH_HOME\tools\` 会被放好 `lessons.ps1`、`check-script.ps1`、`elevate.ps1`。
 
 想改参数就再跑一次已解压的安装脚本：
 
