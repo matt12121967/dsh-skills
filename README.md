@@ -12,7 +12,7 @@ DSH 客户端的基础纪律技能包。装到任何一台机器上，模型就�
 $z="$env:TEMP\dsh-skills.zip"; irm https://codeload.github.com/matt12121967/dsh-skills/zip/refs/heads/main -OutFile $z; Expand-Archive $z "$env:TEMP\dsh-skills-src" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\dsh-skills-src\dsh-skills-main\install.ps1"
 ```
 
-装完新开一个 DSH 会话，技能目录里应出现 43 条（8 条核心纪律 + 35 条通用流程），另外 `$env:DSH_HOME\tools\` 会被放好 `lessons.ps1`、`check-script.ps1`、`elevate.ps1`。
+装完新开一个 DSH 会话，技能目录里应出现 44 条（8 条核心纪律 + 36 条通用流程），另外 `$env:DSH_HOME\tools\` 会被放好 `lessons.ps1`、`check-script.ps1`、`elevate.ps1`。
 
 想改参数就再跑一次已解压的安装脚本：
 
@@ -51,7 +51,7 @@ pwsh -File tools\elevate.ps1 -Script .\deploy.ps1               # 提权运行�
 
 ## 通用流程技能（34 条）
 
-除核心纪律外，仓库还收了 35 条通用流程技能，不需要的可以 `-Only` 挑着装：
+除核心纪律外，仓库还收了 36 条通用流程技能，不需要的可以 `-Only` 挑着装：
 
 ```
 ask-matt, code-review, codebase-design, coding-discipline, decision-preflight,
@@ -60,7 +60,7 @@ implement, implement-spec, improve-codebase-architecture, local-app-first,
 planning-with-files,
 pr, prototype, react-best-practices, research, retro, setup-matt-pocock-skills,
 superpowers-workflow, tdd, teach, to-questionnaire, to-spec, to-tickets, triage,
-wait-what, wayfinder, web-design-guidelines, wizard, writing-for-agents, writing-guidelines
+wait-what, wayfinder, web-design-guidelines, windows-hidden-scheduled-tasks, wizard, writing-for-agents, writing-guidelines
 ```
 
 其中一部分改写自公开资料或第三方技能包，来源与署名见 [THIRD-PARTY.md](THIRD-PARTY.md)。
@@ -130,3 +130,4 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -Force
 ```
 
 没有 git 的机器：重新下载 zip，再跑一次 `install.ps1 -Force`。
+
